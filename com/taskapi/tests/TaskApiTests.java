@@ -66,7 +66,7 @@ public class TaskApiTests extends BaseTest {
     @Test
     @DisplayName("POST /tasks - Should create a new task")
     public void testCreateTask() {
-        String taskBody = "{ \"title\": \"Test Task1\", \"completed\": false }";
+        String taskBody = "{ \"title\": \"Test Task17\", \"completed\": false }";
 
         given()
                 .contentType("application/json")
